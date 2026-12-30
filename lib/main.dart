@@ -58,7 +58,20 @@ class MainApp extends StatelessWidget {
                   CircleAvatar(
                     radius: 50,
                     backgroundImage: AssetImage('assets/image/anas.jpeg'),
-                  )
+                  ),
+
+
+                  SizedBox(
+                    height: 20 ,
+                  ),
+                  Text(
+                    'Anas Mohammed',
+                    style: TextStyle(
+                      fontSize: 23,
+                      fontWeight: FontWeight.w600,
+                    ),
+                  ),
+
 
 
                 ],
