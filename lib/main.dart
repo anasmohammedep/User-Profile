@@ -71,11 +71,57 @@ class MainApp extends StatelessWidget {
                       fontWeight: FontWeight.w600,
                     ),
                   ),
-
-
-
+                  SizedBox(
+                    height: 40,
+                    width: 80,
+                    child: Divider(
+                      thickness: 2,
+                      color: Colors.black12
+                    ),
+                  ),
+                  Text(
+                    'Intern At Dewroute',
+                    style: TextStyle(
+                      fontSize: 19,
+                      fontWeight: FontWeight.w600,
+                    ),
+                  ),
+                  SizedBox(
+                    height: 10,
+                  ),
+                  Text(
+             '''    I am an aspiring Software Developer with a strong interest in learning and exploring new technologies.
+                    I have a basic understanding of HTML, CSS, and JavaScript, and I am currently expanding my skills in Dart and Flutter. 
+                    I am passionate about improving my technical knowledge, developing problem-solving skills,
+                    and building creative and user-friendly applications. I am a quick learner, adaptable,
+                    and always eager to take on new challenges and grow professionally.'''
+                  ),
                 ],
               ),
+
+              //skill section
+              const SizedBox(height: 20),
+              const Align(
+                alignment: Alignment.center,
+                child: Text(
+                  'My Skills',
+                  style: TextStyle(
+                    fontSize: 20,
+                    fontWeight: FontWeight.bold,
+                  ),
+                ),
+              ),
+              const SizedBox(height: 11),
+              const Wrap(
+                spacing: 10,
+                runSpacing: 10,
+                children: [
+                  Chip(label: Text('c')),
+                  Chip(label: Text('html & css')),
+                  Chip(label: Text('Flutter')),
+                  Chip(label: Text('Dart')),
+                ],
+              )
             
           ]
         ),
