@@ -12,10 +12,10 @@ class MainApp extends StatelessWidget {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
       home: Scaffold(
-        appBar: AppBar(
+        appBar: AppBar( 
           title:Text("User Profile"),
           centerTitle: true,
-
+        
           //bg color
           backgroundColor: Colors.brown [150],
 
@@ -80,7 +80,7 @@ class MainApp extends StatelessWidget {
                     ),
                   ),
                   Text(
-                    'Intern At Dewroute',
+                    "Intern At Dewroute",
                     style: TextStyle(
                       fontSize: 19,
                       fontWeight: FontWeight.w600,
@@ -121,7 +121,7 @@ class MainApp extends StatelessWidget {
                   Chip(label: Text('Flutter')),
                   Chip(label: Text('Dart')),
                 ],
-              )
+              ),
             
           ]
         ),
